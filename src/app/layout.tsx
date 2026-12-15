@@ -1,16 +1,31 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const title = "Wilmer Olarte | Ingeniero de Software Full Stack";
+const description =
+  "Portafolio de Wilmer Olarte, Ingeniero de Software Full Stack en Bogotá: React, Next.js, Node.js, .NET, microservicios y desarrollo seguro.";
+
 export const metadata: Metadata = {
-  title: "Mi Portafolio | Desarrollador Full Stack",
-  description:
-    "Portafolio personal de desarrollador web full stack. Proyectos, habilidades y experiencia.",
-  keywords: ["portafolio", "desarrollador", "full stack", "react", "nextjs"],
-  authors: [{ name: "Tu Nombre" }],
+  title,
+  description,
+  keywords: [
+    "Wilmer Olarte",
+    "portafolio",
+    "ingeniero de software",
+    "full stack",
+    "react",
+    "nextjs",
+    "node.js",
+    ".net",
+    "microservicios",
+    "Bogotá",
+  ],
+  authors: [{ name: "Wilmer Estick Olarte Melo" }],
   openGraph: {
-    title: "Mi Portafolio | Desarrollador Full Stack",
-    description: "Portafolio personal de desarrollador web full stack.",
+    title,
+    description,
     type: "website",
+    locale: "es_CO",
   },
 };
 
