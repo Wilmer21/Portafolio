@@ -5,6 +5,7 @@ import { useState, useEffect } from "react";
 const navLinks = [
   { label: "Inicio", href: "#inicio" },
   { label: "Sobre mí", href: "#sobre-mi" },
+  { label: "Experiencia", href: "#experiencia" },
   { label: "Habilidades", href: "#habilidades" },
   { label: "Proyectos", href: "#proyectos" },
   { label: "Contacto", href: "#contacto" },
@@ -30,7 +31,7 @@ export default function Navbar() {
     >
       <div className="max-w-6xl mx-auto px-6 md:px-12 h-16 flex items-center justify-between">
         <a href="#inicio" className="font-mono text-lg font-semibold gradient-text">
-          &lt;DevPortafolio /&gt;
+          &lt;WilmerOlarte /&gt;
         </a>
 
         {/* Desktop links */}
@@ -39,7 +40,7 @@ export default function Navbar() {
             <li key={link.href}>
               <a
                 href={link.href}
-                className="text-slate-400 hover:text-white text-sm font-medium transition-colors duration-200 hover:text-primary"
+                className="text-slate-400 text-sm font-medium transition-colors duration-200 hover:text-primary"
               >
                 {link.label}
               </a>
@@ -49,9 +50,11 @@ export default function Navbar() {
 
         {/* Mobile hamburger */}
         <button
+          type="button"
           className="md:hidden flex flex-col gap-1.5 p-2"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Menú"
+          aria-expanded={menuOpen}
         >
           <span
             className={`block h-0.5 w-6 bg-slate-300 transition-all duration-300 ${menuOpen ? "rotate-45 translate-y-2" : ""}`}

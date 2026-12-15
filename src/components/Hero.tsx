@@ -1,3 +1,5 @@
+import { profile } from "@/data/profile";
+
 export default function Hero() {
   return (
     <section
@@ -17,17 +19,19 @@ export default function Hero() {
         </p>
 
         <h1 className="text-5xl md:text-7xl font-extrabold mb-6 leading-tight">
-          <span className="gradient-text">Tu Nombre</span>
+          <span className="gradient-text">{profile.name}</span>
         </h1>
 
         <h2 className="text-2xl md:text-3xl font-semibold text-slate-300 mb-6">
-          Desarrollador{" "}
+          Ingeniero de Software{" "}
           <span className="text-accent font-mono">Full Stack</span>
         </h2>
 
-        <p className="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
-          Construyo experiencias digitales modernas, rápidas y accesibles.
-          Apasionado por el código limpio y las interfaces que enamoran.
+        <p className="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto mb-4 leading-relaxed">
+          {profile.tagline}
+        </p>
+        <p className="text-slate-400 text-sm font-mono mb-10">
+          <span aria-hidden="true">📍</span> {profile.location}
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -44,12 +48,15 @@ export default function Hero() {
             Contactarme
           </a>
         </div>
+      </div>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float">
-          <div className="w-6 h-10 border-2 border-slate-600 rounded-full flex justify-center pt-2">
-            <div className="w-1 h-3 bg-primary rounded-full animate-bounce" />
-          </div>
+      {/* Scroll indicator */}
+      <div
+        aria-hidden="true"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float hidden sm:block"
+      >
+        <div className="w-6 h-10 border-2 border-slate-600 rounded-full flex justify-center pt-2">
+          <div className="w-1 h-3 bg-primary rounded-full animate-bounce" />
         </div>
       </div>
     </section>
